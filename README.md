@@ -14,3 +14,5 @@
 - [**BBS (웹 게시판)**](https://github.com/JooREC0/bbs) (개인 프로젝트): Node.js, Express, EJS, Oracle Database로 만든 웹 게시판입니다. 회원가입과 로그인, 게시글 작성·수정·삭제 및 검색, 댓글·대댓글, 파일 첨부 기능을 제공합니다.
 
 ## Awards and Honors
+
+- **본선 진출** — 2026 KISIA 정보보호 경진대회 (2026.08) · [참가확인서](assets/certificates/kisia-2026-final.pdf)
