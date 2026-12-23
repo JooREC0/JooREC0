@@ -1,4 +1,4 @@
-# 이주언(Jueon LEE)
+# 이주언(Jueon Lee)
 
 [GitHub](https://github.com/JooREC0) · [Portfolio & Blog](https://joorec0.github.io/)
 
@@ -15,4 +15,4 @@
 
 ## Awards and Honors
 
-- **본선 진출** — 2026 KISIA 정보보호 경진대회 (2026.08) · [참가확인서](assets/certificates/kisia-2026-final.pdf)
+- **본선 진출** — 2026 KISIA 정보보호 경진대회 (2026.08)
