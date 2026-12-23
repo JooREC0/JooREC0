@@ -11,7 +11,7 @@
 
 ## Personal Projects
 
-- [**BBS**](https://github.com/JooREC0/bbs) (2026.05–2026.06) — Node.js, Express, EJS, Oracle Database로 개발한 웹 게시판입니다. 회원가입·로그인, 게시글 작성·수정·삭제·검색, 댓글·대댓글, 파일 첨부 기능을 구현했습니다.
+- [**BBS**](https://github.com/JooREC0/bbs) (2026.05 – 2026.06) — Node.js, Express, EJS, Oracle Database로 개발한 웹 게시판입니다. 회원가입·로그인, 게시글 작성·수정·삭제·검색, 댓글·대댓글, 파일 첨부 기능을 구현했습니다.
 
 ## Awards and Honors
 
